@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Modern Form</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="form-container">
+        <form id="contactForm" class="glass-card">
+            <div class="form-header">
+                <h1>Contact Us</h1>
+                <p>Have questions? Fill out the form below and we'll get back to you.</p>
+            </div>
+            
+            <div class="form-group">
+                <div class="input-container">
+                    <i class="fas fa-user icon"></i>
+                    <input type="text" id="name" name="name" placeholder=" " required>
+                    <label for="name" class="floating-label">Name</label>
+                    <div class="underline"></div>
+                </div>
+                <span class="error-message" id="name-error"></span>
+            </div>
+            
+            <div class="form-group">
+                <div class="input-container">
+                    <i class="fas fa-envelope icon"></i>
+                    <input type="email" id="email" name="email" placeholder=" " required>
+                    <label for="email" class="floating-label">Email</label>
+                    <div class="underline"></div>
+                </div>
+                <span class="error-message" id="email-error"></span>
+            </div>
+            
+            <div class="form-group">
+    <div class="input-container">
+        <i class="fas fa-comment icon textarea-icon"></i>
+        <textarea id="message" name="message" rows="4" placeholder=" " required></textarea>
+        <label for="message" class="floating-label textarea-label">Message</label>
+        <div class="underline textarea-underline"></div>
+    </div>
+    <span class="error-message" id="message-error"></span>
+    <div class="char-count"><span id="char-counter">0</span>/20 characters minimum</div>
+</div>
+            
+            <div class="button-group">
+                <button type="submit" class="submit-btn">
+                    <span>Send Message</span>
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+                <button type="reset" class="reset-btn">
+                    <span>Reset</span>
+                    <i class="fas fa-undo"></i>
+                </button>
+            </div>
+        </form>
+        
+        <div class="success-modal" id="successModal">
+            <div class="modal-content">
+                <div class="success-animation">
+                    <svg class="checkmark" viewBox="0 0 52 52">
+                        <circle class="checkmark-circle" cx="26" cy="26" r="25" fill="none"/>
+                        <path class="checkmark-check" fill="none" d="M14.1 27.2l7.1 7.2 16.7-16.8"/>
+                    </svg>
+                </div>
+                <h2>Message Sent!</h2>
+                <p>Thank you for contacting us. We'll get back to you soon.</p>
+                <button class="close-modal" id="closeModal">OK</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
